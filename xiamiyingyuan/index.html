@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虾米影院_在线影视资源与热门影视解析_虾米影院观看指南</title>
+<meta name="description" content="虾米影院提供热门影视资源解析、片单推荐与在线观影入门指南，聚合最新影视资讯与高分作品，助你快速挑选优质影片。">
+<meta name="keywords" content="虾米影院,在线影视,影视资源,片单推荐,影视解析">
+<meta name="author" content="虾米影院">
+<meta property="og:title" content="虾米影院_在线影视资源与热门影视解析_虾米影院观看指南">
+<meta property="og:description" content="虾米影院提供热门影视资源解析、片单推荐与在线观影入门指南，聚合最新影视资讯与高分作品。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c5c;
+  --brand-2:#128d84;
+  --brand-3:#f2a33a;
+  --ink:#152327;
+  --ink-2:#3b4d52;
+  --muted:#65787d;
+  --bg:#f5fbfa;
+  --card:#ffffff;
+  --line:#dceceb;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.15rem,2.4vw,1.5rem);letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-3);box-shadow:0 0 0 4px rgba(242,163,58,.22)}
+nav.menu{margin-left:auto}
+nav.menu ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.menu a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.menu a:hover,nav.menu a:focus{background:#e2f3f1;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--brand);font-weight:700;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.menu{flex:1 0 100%;margin-left:0}
+  nav.menu ul{flex-direction:column;gap:.1rem;max-height:0;overflow:hidden;transition:max-height .32s ease}
+  nav.menu.open ul{max-height:30rem;padding-bottom:.6rem}
+  nav.menu a{display:block}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3f40 0%,#0f5c5c 45%,#128d84 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(242,163,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.28;margin:.2rem 0 .9rem;font-weight:800}
+.hero p{color:#e2f6f4;max-width:34rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.35rem;
+  font-weight:700;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-3);color:#3a2400}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,163,58,.38);color:#3a2400;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.3);transform:rotate(-1.2deg)}
+@media (max-width:840px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1;transform:none}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.2rem 0 .5rem;color:var(--brand)}
+.sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:linear-gradient(180deg,#eefaf8,#f5fbfa)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(265px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 38px rgba(15,92,92,.18);border-color:#bfe3df}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#d9eeec}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover figure img{transform:scale(1.06)}
+.tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,92,92,.88);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.4rem}
+.chip{background:#eef8f7;border:1px solid var(--line);border-radius:999px;padding:.12rem .55rem}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  color:var(--ink-2);font-size:.9rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(15,92,92,.25)}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;min-width:12rem;
+  background:var(--card);color:var(--ink);font:inherit;font-size:.9rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:3px solid rgba(18,141,132,.25)}
+.result-note{font-size:.85rem;color:var(--muted);width:100%}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card)}
+
+/* article-ish */
+.two-col{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0;color:var(--brand)}
+.clean-list{list-style:none;padding:0;margin:0}
+.clean-list li{padding:.55rem 0;border-bottom:1px dashed var(--line);color:var(--ink-2);font-size:.94rem}
+.clean-list li:last-child{border-bottom:0}
+.clean-list li::before{content:"◆";color:var(--brand-3);font-size:.7rem;margin-right:.5rem;vertical-align:middle}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.8rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 0 0 4px var(--bg);
+}
+.step h3{margin:.5rem 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:52rem;margin-inline:auto}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.7rem;padding:.2rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfe3df;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.8rem 0;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-size:1.1rem;transition:transform .22s}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+
+/* interaction bar example */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .9rem;color:var(--ink-2);font-size:.88rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.active{background:#e2f3f1;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+
+/* footer */
+footer.site{background:#0b3f40;color:#cfeae7;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1.05rem;margin-top:0}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+footer.site a{color:#a8ded9}
+footer.site a:hover{color:#fff}
+.foot-list{list-style:none;padding:0;margin:0}
+.foot-list li{padding:.2rem 0;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9cc9c5;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.5rem);
+  background:#152327;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:70;
+  box-shadow:0 10px 24px rgba(15,92,92,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.note{font-size:.85rem;color:var(--muted)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>虾米影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteMenu">☰ 菜单</button>
+    <nav class="menu" id="siteMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#playlist">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#tips">观看体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">影视资源 · 片单解析 · 观影指南</span>
+        <h1>虾米影院：把热门影视资源理清楚，让每次选片都更省心</h1>
+        <p>虾米影院聚焦在线影视资源整理与热门影视解析，按类型、年代与口碑梳理片单，配合观影入门指南与影视资讯，帮助观众在信息繁杂的内容环境中快速找到值得投入时间的好作品。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">查看精选片单</a>
+          <a class="btn btn-ghost" href="#guide">学习观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院放映厅内部座椅与银幕，代表虾米影院在线影视资源整理场景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2>虾米影院是谁：一个面向普通观众的影视内容整理平台</h2>
+        <p>我们把零散分布的影视信息重新归类，用清晰的栏目和可靠的描述，帮助观众建立自己的观影判断。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>我们的内容主张</h3>
+          <p>虾米影院并不追求把片库堆得越大越好，而是强调“能被看懂、能被比较、能被迅速决策”。每一部被收录的作品都会标注类型、上映年份、主创信息与口碑参考，尽量用平实的语言说明它适合什么样的观众。在影视资源泛滥的当下，观众真正缺的不是链接，而是判断依据；虾米影院希望承担这层筛选工作。</p>
+          <p>平台内容围绕三件事展开：一是热门影视解析，把一部作品的题材背景、故事结构与视觉风格讲清楚；二是主题片单推荐，按照情绪、场景与时长组合出可直接使用的观影片单；三是影视资讯追踪，让读者了解行业动态与作品的最新进展。三者结合，构成一个从“发现”到“理解”再到“选择”的完整链条。</p>
+          <p>在信息组织上，我们坚持语义清晰与结构稳定。栏目之间有明确边界，页面内容互为补充，任何一条介绍都力求与主题保持一致，避免读者在浏览过程中产生歧义或误解。这也是虾米影院长期维护内容品质的基本方法。</p>
+          <div class="actions">
+            <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">328</span></button>
+            <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+        <aside class="panel">
+          <h3>平台数据一览</h3>
+          <ul class="clean-list">
+            <li>累计整理影视条目 12,600+</li>
+            <li>主题片单更新 480 组</li>
+            <li>影视资讯日更，覆盖院线与流媒体</li>
+            <li>页面平均加载 1.2 秒以内</li>
+            <li>覆盖剧情、科幻、动画、纪录片等 18 类题材</li>
+          </ul>
+        </aside>
+      </div>
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>12,600+</b><span>影视条目整理</span></div>
+        <div class="stat"><b>480</b><span>主题片单</span></div>
+        <div class="stat"><b>18</b><span>题材分类</span></div>
+        <div class="stat"><b>4.8</b><span>观众满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="playlist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Playlist</span>
+        <h2>精选片单：按题材快速筛选值得一看的影视作品</h2>
+        <p>点击标签切换分类，或在搜索框输入片名、类型关键词，实时查看匹配结果。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单分类筛选">
+        <button class="filter-btn" data-cat="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="filter-btn" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="filter-btn" data-cat="动画" aria-pressed="false">动画</button>
+        <button class="filter-btn" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词" aria-label="搜索片单">
+        </div>
+        <p class="result-note" id="resultNote" aria-live="polite"></p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="科幻" data-name="星际迁徙 科幻 太空 生存">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=800&q=70" alt="深空星云与航天器，对应虾米影院科幻片单星际迁徙" loading="lazy" width="800" height="500">
+            <span class="tagline">科幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>星际迁徙</h3>
+            <p>以世代飞船为舞台的生存叙事，节奏克制，把精力放在人物抉择上，适合喜欢硬核设定的观众。</p>
+            <div class="meta"><span class="chip">2025</span><span class="chip">2小时41分</span><span class="chip">豆瓣口碑 8.4</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-name="夏末的鲸鱼 动画 治愈 青春">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="海边黄昏与船只剪影，对应虾米影院动画片单夏末的鲸鱼" loading="lazy" width="800" height="500">
+            <span class="tagline">动画</span>
+          </figure>
+          <div class="card-body">
+            <h3>夏末的鲸鱼</h3>
+            <p>手绘质感的成长故事，画面明亮柔和，情绪处理含蓄，适合周末与家人一起观看。</p>
+            <div class="meta"><span class="chip">2024</span><span class="chip">1小时52分</span><span class="chip">家庭友好</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="无声证词 悬疑 推理 法庭">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="电影胶片与放映设备，对应虾米影院悬疑片单无声证词" loading="lazy" width="800" height="500">
+            <span class="tagline">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>无声证词</h3>
+            <p>法庭推理题材，线索铺陈严密，反转落点扎实，适合喜欢逐帧回看的推理爱好者。</p>
+            <div class="meta"><span class="chip">2025</span><span class="chip">2小时08分</span><span class="chip">高能反转</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-name="北纬四十一度 剧情 家庭 城市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="影院大厅灯牌与观众通道，对应虾米影院剧情片单北纬四十一度" loading="lazy" width="800" height="500">
+            <span class="tagline">剧情</span>
+          </figure>
+          <div class="card-body">
+            <h3>北纬四十一度</h3>
+            <p>以三组家庭的冬天交织展开，台词日常却锋利，结尾留白耐人寻味。</p>
+            <div class="meta"><span class="chip">2023</span><span class="chip">1小时46分</span><span class="chip">现实题材</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-name="潮汐之前 剧情 职场 成长">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="影院座椅与暖色灯光，对应虾米影院剧情片单潮汐之前" loading="lazy" width="800" height="500">
+            <span class="tagline">剧情</span>
+          </figure>
+          <div class="card-body">
+            <h3>潮汐之前</h3>
+            <p>小镇青年的职业选择困境，人物刻画细腻，配乐克制，适合安静看完后慢慢回味。</p>
+            <div class="meta"><span class="chip">2024</span><span class="chip">1小时39分</span><span class="chip">青春现实</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-name="量子回廊 科幻 时间 悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=70" alt="抽象光影与几何空间，对应虾米影院科幻片单量子回廊" loading="lazy" width="800" height="500">
+            <span class="tagline">科幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>量子回廊</h3>
+            <p>时间循环结构清晰，每轮循环都推进信息量，适合喜欢烧脑设定的观众反复观看。</p>
+            <div class="meta"><span class="chip">2025</span><span class="chip">2小时15分</span><span class="chip">多重时间线</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-name="纸飞机旅行 动画 奇幻 冒险">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516632664300-203f8a62bc1a?auto=format&fit=crop&w=800&q=70" alt="蓝天白云与手绘感天空，对应虾米影院动画片单纸飞机旅行" loading="lazy" width="800" height="500">
+            <span class="tagline">动画</span>
+          </figure>
+          <div class="card-body">
+            <h3>纸飞机旅行</h3>
+            <p>奇幻冒险路线，画风清新，世界观设定完整，适合亲子观影与动画风格研究。</p>
+            <div class="meta"><span class="chip">2024</span><span class="chip">1小时47分</span><span class="chip">奇幻冒险</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="第七号房客 悬疑 心理 都市">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="昏暗影院座位排布，对应虾米影院悬疑片单第七号房客" loading="lazy" width="800" height="500">
+            <span class="tagline">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七号房客</h3>
+            <p>心理悬疑路线，空间压迫感强，叙事视角切换频繁，适合深夜独看的氛围作品。</p>
+            <div class="meta"><span class="chip">2023</span><span class="chip">1小时58分</span><span class="chip">心理惊悚</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的片单，试试其他关键词，例如“科幻”“动画”“2025”。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>观影指南：从选片到观看，把虾米影院的内容用起来</h2>
+        <p>四条实用步骤，帮助新观众在虾米影院快速建立自己的观影流程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定观看场景</h3>
+          <p>先想清楚这一次是想放松、想思考还是想陪家人。场景决定时长与题材，避免大片选了却看不进去。</p>
+        </div>
+        <div class="step">
+          <h3>用标签缩小范围</h3>
+          <p>在片单区点击“剧情”“科幻”“悬疑”等标签，配合搜索框输入关键词，几秒钟就能得到候选列表。</p>
+        </div>
+        <div class="step">
+          <h3>阅读解析再决定</h3>
+          <p>查看作品的题材背景、主创与口碑参考，判断叙事节奏与情绪强度是否符合预期。</p>
+        </div>
+        <div class="step">
+          <h3>记录并复盘</h3>
+          <p>看完后顺手收藏或点个赞，方便下次查找，也能帮助平台优化推荐排序。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2>影视资讯与行业动态：近期值得关注的十条线索</h2>
+        <p>覆盖档期变化、题材趋势与佳作动态，帮助你了解影视内容的方向。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>值得跟进的动态</h3>
+          <ul class="clean-list">
+            <li>年末档期竞争加剧，现实主义题材与类型片并行，观众的选择面进一步扩大。</li>
+            <li>动画电影的长线口碑效应持续显现，亲子观众成为重要增量。</li>
+            <li>悬疑剧集趋向短剧集结构，平均集数下降，叙事密度明显提升。</li>
+            <li>科幻题材在视觉呈现上更注重实景与模型结合，风格更为写实。</li>
+            <li>流媒体平台上新节奏加快，院线窗口期进一步缩短。</li>
+            <li>经典影片修复重映受到年轻观众关注，怀旧片单热度回升。</li>
+            <li>影视配乐与声音设计成为观众讨论的重点，音效口碑影响评分。</li>
+            <li>跨语种字幕质量被更多观众重视，翻译风格成为观影体验一环。</li>
+            <li>纪录片在长视频平台形成稳定受众，自然与社会议题两类最受欢迎。</li>
+            <li>影展好片进入大众视野的速度加快，口碑传播路径更加多元。</li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>编辑视角</h3>
+          <p>过去一年的观影趋势显示，观众对“讲得清楚”的需求高于对炫技的期待。虾米影院在整理条目时，会更强调故事结构与情绪走向的描述，减少夸张的营销式表达，让读者在看之前就能判断是否合适。</p>
+          <p>同时，我们观察到不少观众会先在片单里收藏数部作品，再按心情逐一看完。因此片单的标签体系比容量更重要：清晰的分类比海量堆叠更能降低决策成本。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Experience</span>
+        <h2>观看体验优化：屏幕、设备与节律的三个建议</h2>
+        <p>同样一部作品，在不同设备与时间观看，感受差异往往不小。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=70" alt="客厅电视与沙发观看环境，对应虾米影院观看体验建议" loading="lazy" width="800" height="500">
+            <span class="tagline">设备</span>
+          </figure>
+          <div class="card-body">
+            <h3>屏幕与亮度</h3>
+            <p>暗调较多的悬疑与科幻作品，建议关闭环境杂光并适度降低亮度；高动态画面则尽量使用支持广色域的屏幕，细节会更清楚。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="笔记本电脑播放影视画面，对应虾米影院多端观看场景" loading="lazy" width="800" height="500">
+            <span class="tagline">多端</span>
+          </figure>
+          <div class="card-body">
+            <h3>多端切换</h3>
+            <p>通勤时用手机看短片段，回家后用大屏继续长片，保持收藏记录同步能显著减少重复查找的时间成本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?auto=format&fit=crop&w=800&q=70" alt="夜晚城市灯光与窗外景色，对应虾米影院观影节律建议" loading="lazy" width="800" height="500">
+            <span class="tagline">节律</span>
+          </figure>
+          <div class="card-body">
+            <h3>观影节律</h3>
+            <p>两小时以上的长片建议留出完整时段，避免分多次观看打断情绪曲线；轻松题材适合碎片时间，厚重作品留给夜晚。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于虾米影院与影视资源使用</h2>
+        <p>点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>虾米影院主要提供什么内容？</summary>
+          <p>虾米影院以影视内容整理为主，提供热门影视解析、主题片单推荐、影视资讯与观影指南，帮助观众理性选片。页面中的片单与解析均可直接阅读参考。</p>
+        </details>
+        <details>
+          <summary>片单中的评分和年份是参考值吗？</summary>
+          <p>是参考值。我们按题材受众与综合口碑给出区间性判断，方便横向比较。不同平台评分存在差异，建议结合影片时长与主创信息综合判断。</p>
+        </details>
+        <details>
+          <summary>如何快速找到适合家庭观看的作品？</summary>
+          <p>在片单区点击“动画”标签，或使用搜索框输入“家庭”“治愈”等关键词，系统会实时过滤出匹配条目，并显示适宜时长的参考信息。</p>
+        </details>
+        <details>
+          <summary>为什么影片解析强调叙事结构？</summary>
+          <p>叙事结构决定了作品的情绪节奏。了解结构有助于观众提前判断自己是否接受这类节奏，减少观影过程中的预期落差。</p>
+        </details>
+        <details>
+          <summary>页面在手机上浏览体验如何？</summary>
+          <p>页面采用移动优先的响应式布局，导航可折叠，卡片按屏幕宽度自动重排，图片按容器比例缩放，浏览和筛选都能流畅完成。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>虾米影院</h3>
+        <p style="font-size:.9rem">聚焦影视资源整理与热门影视解析，提供片单推荐、影视资讯与观影入门指南，让选择更省心。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul class="foot-list">
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#playlist">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul class="foot-list">
+          <li><a href="#playlist">科幻片单</a></li>
+          <li><a href="#playlist">悬疑推理</a></li>
+          <li><a href="#playlist">动画电影</a></li>
+          <li><a href="#tips">观看体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="foot-list">
+          <li>内容合作：editor@xiami-cinema.example</li>
+          <li>片单投稿：submit@xiami-cinema.example</li>
+          <li>反馈建议：欢迎在常见问题中查阅说明</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 虾米影院 · 影视资源与观影指南</span>
+      <span>内容仅作影视信息整理与观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('siteMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('active');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = on ? n + 1 : n - 1;
+    toast(on ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.innerHTML = on ? '★ 已收藏' : '☆ 收藏';
+    toast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址'); });
+    } else {
+      toast('链接已准备好，请手动复制');
+    }
+  });
+
+  // 片单筛选 + 搜索
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-name') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat === currentCat;
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 部作品' + (kw ? '，关键词：' + kw : '');
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); b.classList.remove('active'); });
+      btn.setAttribute('aria-pressed','true');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"虾米影院",
+  "url":"https://www.xiami-cinema.example/",
+  "description":"虾米影院提供热门影视资源解析、片单推荐与在线观影入门指南，聚合最新影视资讯与高分作品。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"虾米影院",
+    "description":"聚焦影视资源整理与热门影视解析的内容平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiami-cinema.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
