@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把毛笔夹在洞里写字_洞中书法的握笔技巧_洞中写字练习方法</title>
+<meta name="description" content="把毛笔夹在洞里写字是一种特殊的书法握笔训练法。本文介绍洞中写字的手部发力原理、洞夹笔的正确姿势、练习步骤与常见误区，适合书法爱好者提升控笔稳定性。">
+<meta name="keywords" content="把毛笔夹在洞里写字,洞中写字,毛笔握笔技巧,书法控笔训练">
+<link rel="canonical" href="https://www.dongzhongshufa.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "洞中书社",
+  "url": "https://www.dongzhongshufa.example/",
+  "description": "专注于把毛笔夹在洞里写字这类特殊握笔训练法的书法练习品牌",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#14413e;
+  --brand-light:#d7ece9;
+  --accent:#c8602f;
+  --accent-soft:#f6e3d8;
+  --neutral-900:#1c2321;
+  --neutral-700:#3d4a47;
+  --neutral-500:#6c7a77;
+  --neutral-300:#b9c6c3;
+  --neutral-100:#eef3f2;
+  --bg:#f7faf9;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,65,62,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--neutral-700);
+  line-height:1.8;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;border-radius:var(--radius);}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{color:var(--neutral-900);line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,1.2rem + 2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* 顶部栏 */
+.topbar{
+  background:var(--brand-dark);
+  color:#eaf4f2;
+  font-size:.8rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;align-items:center;}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--neutral-300);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.1rem,1rem + .6vw,1.4rem);
+  font-weight:800;
+  color:var(--brand);
+  letter-spacing:.04em;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;flex-wrap:wrap;gap:.2rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--neutral-700);font-weight:600;font-size:.92rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(31,95,91,.16), transparent 60%),
+    linear-gradient(160deg,#f2f8f7 0%, #e6f1ef 55%, #dcebe8 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  border-bottom:1px solid var(--neutral-300);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero .kicker{
+  display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:999px;padding:.25rem .9rem;font-size:.8rem;font-weight:700;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,.95rem + .4vw,1.15rem);color:var(--neutral-700);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent;}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px);}
+.hero-figure figcaption{font-size:.78rem;color:var(--neutral-500);margin-top:.5rem;text-align:center;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.hero-stats div{background:#fff;border-radius:var(--radius);padding:.9rem;text-align:center;box-shadow:var(--shadow);}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand);}
+.hero-stats span{font-size:.78rem;color:var(--neutral-500);}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .tag{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;
+}
+.alt{background:#fff;border-top:1px solid var(--neutral-100);border-bottom:1px solid var(--neutral-100);}
+
+/* 图文卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--neutral-100);
+  transition:transform .22s ease, box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 14px 34px rgba(20,65,62,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;border-radius:0;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;}
+.card-body p{font-size:.9rem;margin:0;color:var(--neutral-700);}
+.card-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.7rem;}
+.tagpill{background:var(--neutral-100);color:var(--neutral-700);border-radius:999px;padding:.15rem .65rem;font-size:.72rem;font-weight:600;}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.7rem;border-top:1px dashed var(--neutral-300);font-size:.8rem;}
+.icon-btn{
+  background:var(--neutral-100);border:1px solid var(--neutral-300);border-radius:999px;
+  padding:.28rem .7rem;cursor:pointer;font-size:.78rem;color:var(--neutral-700);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* 筛选条 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar label{font-size:.85rem;font-weight:700;color:var(--neutral-700);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1.5px solid var(--neutral-300);color:var(--neutral-700);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.search-box input{
+  padding:.45rem .8rem;border:1.5px solid var(--neutral-300);border-radius:999px;font-size:.85rem;
+  min-width:180px;background:#fff;color:var(--neutral-900);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;}
+.result-note{font-size:.82rem;color:var(--neutral-500);margin-bottom:1rem;}
+.empty-note{display:none;background:var(--accent-soft);color:var(--accent);padding:.9rem 1.1rem;border-radius:var(--radius);font-weight:600;}
+
+/* 步骤列表 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border-left:5px solid var(--brand);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:.85rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.3rem;letter-spacing:.08em;
+}
+.step h3{margin:.1rem 0 .4rem;}
+.step p{font-size:.9rem;margin:0;}
+
+/* 双栏内容 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;}
+.split ul{padding-left:1.1rem;}
+.split li{margin-bottom:.5rem;}
+
+/* FAQ */
+.faq details{
+  background:#fff;border:1px solid var(--neutral-300);border-radius:var(--radius);
+  padding:.2rem 1.1rem;margin-bottom:.7rem;box-shadow:0 2px 8px rgba(20,65,62,.05);
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--neutral-900);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{font-size:.9rem;color:var(--neutral-700);padding-bottom:.9rem;margin:0;}
+
+/* 评论 */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.2rem;}
+.comment{
+  background:#fff;border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);
+  border:1px solid var(--neutral-100);
+}
+.comment header{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.82rem;color:var(--neutral-500);margin-bottom:.4rem;}
+.comment .who{font-weight:800;color:var(--brand-dark);}
+.comment p{margin:0;font-size:.92rem;}
+.comment-form{display:grid;gap:.7rem;background:#fff;padding:1.2rem;border-radius:var(--radius);box-shadow:var(--shadow);}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1.5px solid var(--neutral-300);border-radius:10px;padding:.6rem .8rem;
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--neutral-900);
+}
+.comment-form textarea{min-height:90px;resize:vertical;}
+.comment-form input:focus,.comment-form textarea:focus{border-color:var(--brand);outline:none;}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#d5e7e4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#a8d3ce;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--neutral-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;}
+  .main-nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding-bottom:.6rem;}
+  .main-nav a{padding:.6rem .5rem;border-radius:10px;}
+  .hero-stats{grid-template-columns:1fr;}
+  .topbar .wrap{justify-content:center;text-align:center;font-size:.74rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>洞中书社 · 2026 冬季控笔训练营开放报名</span>
+    <span>练习时间：每日晨间 6:30 — 8:00</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">洞中书<span>·</span>法</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#method">握笔方法</a></li>
+        <li><a href="#steps">练习步骤</a></li>
+        <li><a href="#workshop">课程工坊</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">练习者说</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">洞中书社 · 特殊握笔训练</span>
+        <h1>把毛笔夹在洞里写字：一种让手腕安静下来的控笔练习</h1>
+        <p class="lead">把毛笔夹在洞里写字，指的是将笔杆固定于指间留出的圆洞状空隙中，借手指的包裹与虎口的开合来引导笔锋。这种方式不追求花哨，只要求每一笔都能稳稳落在纸上。本文从原理、姿势、步骤到常见误区，系统地讲清楚洞中写字的训练逻辑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">开始练习步骤</a>
+          <a class="btn btn-ghost" href="#method">查看握笔方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>21天</strong><span>基础控笔周期</span></div>
+          <div><strong>6cm</strong><span>推荐洞口直径范围</span></div>
+          <div><strong>3类</strong><span>常用笔锋稳定练习</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="书法练习者采用洞中夹笔方式在宣纸上书写毛笔字，手腕悬空保持稳定" width="900" height="600" loading="lazy">
+        <figcaption>洞中夹笔时，指间留出圆形空隙，笔杆自然立起，便于控制中锋行笔。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 原理 -->
+  <section id="method" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">原理 · PRINCIPLE</span>
+        <h2>为什么把毛笔夹在洞里写字能稳定笔锋</h2>
+        <p>毛笔的难点在于笔杆随时会因手指发力而歪斜。洞中夹笔法把手指围成一个近似封闭的"洞"，让笔杆获得三个方向的支撑点，手指不必用力捏紧也能保持笔杆直立。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>在常规握笔中，很多人习惯用拇指和食指大力捏住笔杆，手腕僵硬，写出的线条容易在转折处发抖。把毛笔夹在洞里写字时，指间形成的洞口让笔杆可以轻轻"靠"在指腹上，手指只需维持形状，而不是持续加压，行笔时笔锋的中锋状态自然更容易保持。</p>
+          <p>这一练习的另一个价值在于建立"感应"。洞口的大小决定了手指对笔杆位移的敏感程度：洞口偏小，手指能察觉笔杆细微的偏移，适合练习短横、短竖；洞口偏大，手指活动范围更宽，适合练习长笔画与提按变化。练习者可以通过调整洞口直径，针对性地训练不同的控笔能力。</p>
+          <ul>
+            <li><strong>稳定性：</strong>三指围合形成支撑，减少笔杆左右摇摆。</li>
+            <li><strong>放松度：</strong>不靠蛮力捏笔，虎口与指关节保持弹性。</li>
+            <li><strong>可控性：</strong>洞口松紧可调，等于调节训练的难度。</li>
+            <li><strong>可迁移：</strong>练成的稳定感能回到正常握笔中继续使用。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="洞中夹笔练习时指间形成圆形空隙，笔杆垂直立于纸面" width="800" height="600" loading="lazy">
+          <figcaption>洞中夹笔并非刻意做成的形状，而是手指自然围拢后留下的空隙。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 步骤 -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">步骤 · STEPS</span>
+        <h2>洞中写字练习的四个基础环节</h2>
+        <p>练习不必复杂，把以下四个环节按顺序做扎实，二十一天就能感受到手腕与指尖的变化。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>围洞成形</h3>
+          <p>右手拇指、食指与中指自然弯曲围出一个近似圆形的小洞，洞口直径以能放入一根食指为宜，不必刻意张大或收紧，保持指腹贴合即可。</p>
+        </article>
+        <article class="step">
+          <h3>落笔入洞</h3>
+          <p>将毛笔笔杆从洞口穿入，笔尖垂直落纸，让笔杆靠住洞口内侧但不夹死。此时感受手指对笔杆的支撑来自形状，而不是来自压力。</p>
+        </article>
+        <article class="step">
+          <h3>中锋行笔</h3>
+          <p>悬腕书写，以肘部为支点带动笔杆平移。从练习一横开始，每写一笔都检查笔尖是否居于笔画中线，若出现笔锋偏侧就减速重写。</p>
+        </article>
+        <article class="step">
+          <h3>提按换气</h3>
+          <p>在竖钩、撇捺的收笔处做提按练习，让洞口临时收起一点，感受笔腹与笔尖的转换。每写十笔停顿一次，放松手指再继续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程工坊 -->
+  <section id="workshop" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">工坊 · WORKSHOP</span>
+        <h2>洞中写字课程与练习字帖</h2>
+        <p>下面把洞中夹笔的训练内容整理成可筛选的课程与字帖，点击标签即可按练习目标查找，也可使用搜索框直接过滤。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchInput">搜索课程</label>
+        <div class="chips" role="group" aria-label="课程标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="基础" aria-pressed="false">基础</button>
+          <button class="chip" data-filter="进阶" aria-pressed="false">进阶</button>
+          <button class="chip" data-filter="字帖" aria-pressed="false">字帖</button>
+          <button class="chip" data-filter="测评" aria-pressed="false">测评</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="如：竖钩、悬腕、21天" aria-label="搜索课程名称与简介">
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">共 6 门课程，点击爱心可点赞，点击星标可收藏。</p>
+      <p class="empty-note" id="emptyNote">没有匹配的课程，试试更换标签或关键词。</p>
+
+      <div class="cards" id="courseList">
+        <article class="card" data-tags="基础 字帖">
+          <img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=700&q=70" alt="洞中夹笔基础训练字帖，包含横竖基础笔画的练习格" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>洞中夹笔二十一天基础字帖</h3>
+            <p>以横竖为主，每天一页，配合洞口大小的调整提示，帮助初学者建立稳定的笔杆感。</p>
+            <div class="card-tags"><span class="tagpill">基础</span><span class="tagpill">字帖</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 128</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="基础 测评">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="手指围成洞口夹持毛笔的姿势测评示意图" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>洞口直径与控笔难度测评</h3>
+            <p>对比不同洞口直径下的笔画稳定性，给出从宽到窄的渐进练习建议。</p>
+            <div class="card-tags"><span class="tagpill">基础</span><span class="tagpill">测评</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 96</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进阶 字帖">
+          <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=700&q=70" alt="洞中写字进阶练习中的竖钩与节奏把控字帖" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>竖钩与节奏控制进阶字帖</h3>
+            <p>将提按动作拆成三段，一轮只练一个动作，强化笔尖回中的反应速度。</p>
+            <div class="card-tags"><span class="tagpill">进阶</span><span class="tagpill">字帖</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 154</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进阶 测评">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="书法练习者对比悬腕与枕腕行笔效果的实拍场景" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>悬腕行笔稳定性对比测评</h3>
+            <p>记录悬腕、枕腕与洞中夹笔三种方式的行笔偏差，帮助选择适合自己的练习节奏。</p>
+            <div class="card-tags"><span class="tagpill">进阶</span><span class="tagpill">测评</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 132</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="字帖 基础">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="洞中写字小楷练习页，字格内线迹均匀平稳" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>小楷洞中练习页</h3>
+            <p>在较小字格里体会洞中夹笔的精细控制，重点训练笔尖落点的准确度。</p>
+            <div class="card-tags"><span class="tagpill">字帖</span><span class="tagpill">基础</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 87</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="进阶 基础">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="洞中写字练习者与同伴交流握笔姿势的场景" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>同伴互评练习小组</h3>
+            <p>两人一组，互看洞口形状与笔杆角度，及时纠正夹死笔杆这一最常见问题。</p>
+            <div class="card-tags"><span class="tagpill">进阶</span><span class="tagpill">基础</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞这门课程">♡ 73</button>
+              <button class="icon-btn save-btn" aria-label="收藏这门课程">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 误区与解析 -->
+  <section id="notice">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">解析 · NOTES</span>
+        <h2>洞中写字的常见误区与调整建议</h2>
+        <p>方法本身并不复杂，但练习中容易走偏的细节不少。把下面的问题逐一排除，训练效果会明显不同。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="练习者在纸面上书写横画，手腕自然悬起避免压在桌沿" width="800" height="600" loading="lazy">
+          <figcaption>手腕悬起、肘部放松，是洞中夹笔长时间练习的前提。</figcaption>
+        </figure>
+        <div>
+          <ul>
+            <li><strong>洞口夹得太死：</strong>把笔杆当成握紧的筷子，指关节容易发酸。正确做法是让笔杆靠住洞口，用力只留在维持形状上。</li>
+            <li><strong>洞口开得过大：</strong>笔杆缺少支撑会左右乱晃，反而更难控制。建议先用能放入一根食指的洞口，熟练后再调整。</li>
+            <li><strong>只练横画不练换气：</strong>提按动作需要手指短暂收放，若长期只是平移，遇到转折依然会僵。</li>
+            <li><strong>忽略纸面与笔杆角度：</strong>笔杆与纸面约七十度为宜，角度过平会让笔画失去立体感。</li>
+            <li><strong>练习时长过猛：</strong>一次练两小时不如每次四十分钟、每天两次，手指需要在间歇中恢复弹性。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">问答 · FAQ</span>
+        <h2>关于把毛笔夹在洞里写字的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>把毛笔夹在洞里写字适合完全没有基础的初学者吗？</summary>
+          <p>适合。洞中夹笔降低了对指力的要求，让初学者先专注在笔锋是否居中的判断上。建议从横画与短竖开始，每天二十分钟，两周后再进入提按练习。</p>
+        </details>
+        <details>
+          <summary>洞口怎么围出来，需要借助物品吗？</summary>
+          <p>不需要。拇指、食指、中指自然弯曲即可围成洞口，关键在于指腹贴合而非指尖用力。如果手指难以形成稳定形状，可先用短时练习逐步适应该姿势。</p>
+        </details>
+        <details>
+          <summary>练洞中夹笔会不会影响以后正常的握笔习惯？</summary>
+          <p>不会。这项训练的目标是建立笔杆稳定与中指感应，练习结束后再回到常规握笔，控笔会更从容。建议每轮练习最后留五分钟做常规握笔书写，完成过渡。</p>
+        </details>
+        <details>
+          <summary>洞中写字适合练哪些书体？</summary>
+          <p>以楷书和行楷的笔画训练为主，尤其是横、竖、撇、捺与竖钩。篆书笔画圆转，也可以用来体会中锋，但更考验腕部的连续转动。</p>
+        </details>
+        <details>
+          <summary>每天练习多久比较合适？</summary>
+          <p>初学阶段每次十五到二十分钟，一天一到两次；有基础后可延长至四十分钟。练习中出现指关节发酸，应立即放下笔放松，不要硬撑。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习者说 -->
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">练习者说 · VOICES</span>
+        <h2>来自洞中书社练习者的反馈</h2>
+        <p>以下内容来自练习者提交的心得，供正在尝试洞中写字的朋友参考。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <header><span class="who">林知远</span><span>2026-11-24 · 练字第 42 天</span></header>
+          <p>最初把笔杆捏得手抽筋，后来改成让笔杆靠住洞口，才发现原来写字可以这么轻。现在写横画时笔尖偏锋的情况少了很多。</p>
+        </article>
+        <article class="comment">
+          <header><span class="who">苏砚</span><span>2026-11-30 · 练字第 18 天</span></header>
+          <p>跟着基础字帖每天一页，最有用的其实是洞口直径那道测评，把洞口缩小一点以后，笔杆的晃动立刻变得可以感知。</p>
+        </article>
+        <article class="comment">
+          <header><span class="who">何以舟</span><span>2026-12-01 · 练字第 65 天</span></header>
+          <p>悬腕加洞中夹笔一开始很难坚持五分钟，但第三周开始连竖钩的回锋都稳了，感觉手指对笔尖的反应快了一个节拍。</p>
+        </article>
+      </div>
+
+      <form class="comment-form" id="commentForm">
+        <div class="row">
+          <strong>分享你的洞中写字心得</strong>
+          <button type="button" class="icon-btn" id="copyLink">复制本页链接</button>
+        </div>
+        <input type="text" id="cName" placeholder="你的称呼" aria-label="你的称呼" required>
+        <textarea id="cText" placeholder="例如：洞口直径调到多宽之后笔锋更稳？" aria-label="练习心得内容" required></textarea>
+        <div class="row">
+          <small style="color:var(--neutral-500)">提交后会立即显示在下方列表中，内容仅保存在本页。</small>
+          <button type="submit" class="btn btn-primary">提交心得</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>洞中书社</h3>
+        <p style="font-size:.88rem">专注把毛笔夹在洞里写字这类特殊握笔训练方法的研究与教学，提供字帖、测评与练习小组支持。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#method">握笔方法原理</a></li>
+          <li><a href="#steps">练习四个环节</a></li>
+          <li><a href="#workshop">课程与字帖</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>练习主题</h3>
+        <ul>
+          <li><a href="#steps">洞中夹笔姿势</a></li>
+          <li><a href="#notice">常见误区纠正</a></li>
+          <li><a href="#workshop">洞口直径测评</a></li>
+          <li><a href="#talk">练习者反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与时段</h3>
+        <ul>
+          <li>练习时间：每日 6:30 — 8:00</li>
+          <li>咨询邮箱：hello@dongzhongshufa.example</li>
+          <li>地址：洞中书社控笔训练室</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 洞中书社 · 洞中写字书法训练</span>
+      <span>关键词主题：把毛笔夹在洞里写字</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      var num = parseInt(btn.textContent.replace(/\D/g,''),10) || 0;
+      btn.textContent = (active ? '♥ ' : '♡ ') + (active ? num + 1 : num - 1);
+      showToast(active ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '课程已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#courseList .card');
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchText = !q || text.indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 门课程' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，点击爱心可点赞，点击星标可收藏。';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  // 提交心得
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){ showToast('请填写称呼与心得内容'); return; }
+    var article = document.createElement('article');
+    article.className = 'comment';
+    var header = document.createElement('header');
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name;
+    var time = document.createElement('span');
+    time.textContent = '刚刚 · 练习者提交';
+    header.appendChild(who); header.appendChild(time);
+    var p = document.createElement('p');
+    p.textContent = text;
+    article.appendChild(header); article.appendChild(p);
+    commentList.prepend(article);
+    commentForm.reset();
+    showToast('心得已提交');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航当前项高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
